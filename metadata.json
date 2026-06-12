@@ -1,0 +1,6 @@
+{
+  "name": "Adv QR Reader",
+  "description": "An advanced offline-first QR scanner and Base64 Nepalese & English payload decoder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. Glowing outer scanner corner brackets (representing scanner camera frame) -->
+    <!-- Top-Left Bracket -->
+    <path
+        android:fillColor="#8BE5FF"
+        android:pathData="M24,24 h12 v4 h-8 v8 h-4 z" />
+    <!-- Top-Right Bracket -->
+    <path
+        android:fillColor="#8BE5FF"
+        android:pathData="M84,24 h-12 v4 h8 v8 h4 z" />
+    <!-- Bottom-Left Bracket -->
+    <path
+        android:fillColor="#8BE5FF"
+        android:pathData="M24,84 h12 v-4 h-8 v-8 h-4 z" />
+    <!-- Bottom-Right Bracket -->
+    <path
+        android:fillColor="#8BE5FF"
+        android:pathData="M84,84 h-12 v-4 h8 v-8 h4 z" />
+
+    <!-- 2. The High-Fidelity Vector QR Code Logo with Neon Cyan to Purple Gradient -->
+    <!-- Part A: The Three Finder Rings (Even-Odd Fill to create hollow centers) -->
+    <path
+        android:fillType="evenOdd"
+        android:strokeWidth="0"
+        android:pathData="M34,34 h12 v12 h-12 z M36,36 h8 v8 h-8 z M62,34 h12 v12 h-12 z M64,36 h8 v8 h-8 z M34,62 h12 v12 h-12 z M36,64 h8 v8 h-8 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="34"
+                android:startY="34"
+                android:endX="74"
+                android:endY="74"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#8BE5FF" />
+                <item android:offset="1.0" android:color="#D0BCFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Part B: Finder Center Squares + All Binary Data Modules -->
+    <path
+        android:strokeWidth="0"
+        android:pathData="M38,38 h4 v4 h-4 z M66,38 h4 v4 h-4 z M38,66 h4 v4 h-4 z M50,34 h4 v4 h-4 z M54,34 h4 v4 h-4 z M50,38 h4 v4 h-4 z M46,42 h4 v4 h-4 z M54,42 h4 v4 h-4 z M58,42 h4 v4 h-4 z M34,46 h4 v4 h-4 z M38,46 h4 v4 h-4 z M46,46 h4 v4 h-4 z M62,46 h4 v4 h-4 z M66,46 h4 v4 h-4 z M38,50 h4 v4 h-4 z M50,50 h4 v4 h-4 z M54,50 h4 v4 h-4 z M58,50 h4 v4 h-4 z M70,50 h4 v4 h-4 z M46,54 h4 v4 h-4 z M54,54 h4 v4 h-4 z M62,54 h4 v4 h-4 z M66,54 h4 v4 h-4 z M50,58 h4 v4 h-4 z M54,58 h4 v4 h-4 z M70,58 h4 v4 h-4 z M46,62 h4 v4 h-4 z M62,62 h4 v4 h-4 z M66,62 h4 v4 h-4 z M50,66 h4 v4 h-4 z M54,66 h4 v4 h-4 z M70,66 h4 v4 h-4 z M46,70 h4 v4 h-4 z M58,70 h4 v4 h-4 z M62,70 h4 v4 h-4 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="34"
+                android:startY="34"
+                android:endX="74"
+                android:endY="74"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#8BE5FF" />
+                <item android:offset="1.0" android:color="#D0BCFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3. Glowing horizontal scanning laser beam centered vertically across the QR code (y = 54) -->
+    <path
+        android:pathData="M20,54 h68 v1.5 M88,54">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="20"
+                android:startY="55"
+                android:endX="88"
+                android:endY="55"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#00FFA834" />
+                <item android:offset="0.5" android:color="#FFFFA834" />
+                <item android:offset="1.0" android:color="#00FFA834" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Solid centerpiece glow block -->
+    <path
+        android:fillColor="#FFA834"
+        android:pathData="M48,54 h12 v1.5 h-12 z" />
+
+</vector>
